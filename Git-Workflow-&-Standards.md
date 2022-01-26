@@ -14,7 +14,10 @@ Everyone has a branch named after them, for example I have a branch 'nick'. Your
 To avoid instability and merge conflicts in main levels, it is important to work in test levels while working on non-level related work (blueprints, etc). In the Unreal project folder, there will be a folder 'Test' with sub-folders with everyone's names - this is where you can create your own test level(s).
 
 ### Merge Conflicts
-Only one copy of a file can exist, and git does not support file locking. This means that multiple people could be editing the same file in different ways at the same time. If the same file gets merged by multiple people from the same last commit, you will encounter a merge conflict! **In this case, it is important to choose the more valuable version of the file.** If someone was making meaningful edits to a level, and you accidentally committed edits that aren't important - the version of the file with meaningful edits is more important! 
+Only one copy of a file can exist, and git does not support file locking. This means that multiple people could be editing the same file in different ways at the same time. If the same file gets merged by multiple people from the same last commit, you will encounter a merge conflict! **In this case, it is important to choose the more valuable version of the file.** If someone was making meaningful edits to a level, and you accidentally committed edits that aren't important - the version of the file with meaningful edits is more important!
+
+### Large Files
+The goal is to keep the project folder as small as possible! Unfortunately GitHub doesn't give us unlimited storage for free, so we have to be careful with what gets imported to the project. Because of this, importing large files or asset packs is something that needs to be considered on a case by case basis - reach out to Nick & David.
 
 # FAQ
 ### My name branch is out of date with main!
