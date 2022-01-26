@@ -1,7 +1,7 @@
 # Wiki
-Welcome to the NDQA-Game-Chill wiki! Here you will find guides, docs, and other useful info to reference.
+Welcome to the NDQA-Game-Chill wiki! Here you will find guides, docs, and other useful info to reference. Please check out the different pages in the sidebar!
 
-## Introduction
+# Getting Started
 ### Create Accounts
 * [GitHub](https://github.com/)
 * [Epic Games](https://www.epicgames.com/)
@@ -13,9 +13,3 @@ Welcome to the NDQA-Game-Chill wiki! Here you will find guides, docs, and other 
 ### Setup Project
 1. Log into your GitHub account in Sourcetree
 2. Clone the following git repo - `https://github.com/davidflyr/NDQA-Game-Chill.git`
-
-## Reference
-[Git Workflow & Standards](https://github.com/davidflyr/NDQA-Game-Chill/wiki/Git-Workflow-&-Standards)
-
-## Guides
-[A Guide to Git & Sourcetree](https://github.com/davidflyr/NDQA-Game-Chill/wiki/Guide-to-Git-&-Sourcetree)
