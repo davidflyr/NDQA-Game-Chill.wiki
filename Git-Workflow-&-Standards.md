@@ -2,7 +2,7 @@
 Working in git is how we collaborate - below is a general example of what your workflow in git should look like! 
 
 1. Merge main branch into your name branch (makes your branch up to date with main)
-2. Work in your name branch (never work directly in main branch)
+2. Work in your name branch, making commits, etc (never work directly in main branch)
 3. Merge your name branch into main branch (when your work is ready/stable)
 4. Rinse, Repeat!
 
