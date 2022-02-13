@@ -29,6 +29,9 @@
 | ![](https://github.com/davidflyr/NDQA-Game-Chill/blob/main/Assets/Wiki/unreal_01.png) | ![](https://github.com/davidflyr/NDQA-Game-Chill/blob/main/Assets/Wiki/unreal_02.png) |
 
 # Working with subversion
+
+TL:DR - Make sure you sync/update your project folder before doing any work, and check your files back in if you are done with them (don't leave them checked out overnight for example).
+
 ## In Unreal
 Using Unreal's built in Source Control feature is probably going to be the most convenient for most people to use, on most occasions.
 ### Icons
